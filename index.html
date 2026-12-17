@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Cleo Duarte | Nail Designer em São Francisco do Sul</title>
+  <meta name="description" content="Alongamento, esmaltação e blindagem em gel no bairro Ubatuba, São Francisco do Sul – SC. Agende pelo WhatsApp." />
+  <meta name="theme-color" content="#2b1e15" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Cleo Duarte | Nail Designer" />
+  <meta property="og:description" content="Unhas em gel no bairro Ubatuba, São Francisco do Sul – SC. Agende pelo WhatsApp." />
+  <meta property="og:image" content="assets/og-cleo-duarte.jpg" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preload" as="image" href="assets/capa.webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cafe-deep: #2b1e15; --cafe: #3e2b1e; --chocolate: #422e20;
+      --creme: #ceb292; --caramelo: #b5896c; --off: #f6f1ea;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100svh; background: var(--cafe-deep); color: var(--off);
+      font-family: var(--sans); -webkit-font-smoothing: antialiased;
+      display: flex; justify-content: center;
+    }
+    .page { width: 100%; max-width: 460px; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); }
+
+    .cover { position: relative; aspect-ratio: 900 / 979; max-height: 62svh; width: 100%; overflow: hidden; }
+    .cover img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
+    .cover::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(43,30,21,0) 45%, rgba(43,30,21,.7) 78%, var(--cafe-deep) 100%);
+    }
+
+    .intro { position: relative; z-index: 1; margin-top: -5.5rem; padding: 0 1.5rem; text-align: center; }
+    .mono { width: 52px; height: 52px; margin: 0 auto .6rem; display: block; }
+    h1 { font-family: var(--serif); font-weight: 400; font-size: 2rem; line-height: 1.1; margin: 0; letter-spacing: -.01em; }
+    .role { margin: .35rem 0 0; font-size: .72rem; letter-spacing: .28em; text-transform: uppercase; color: var(--creme); }
+    .lead { margin: 1rem auto 0; max-width: 22rem; font-size: .95rem; line-height: 1.6; color: rgba(246,241,234,.82); text-wrap: balance; }
+    .lead em { font-family: var(--serif); font-style: italic; color: var(--creme); font-size: 1.08em; }
+
+    .links { list-style: none; margin: 1.8rem 0 0; padding: 0 1.25rem; display: grid; gap: .8rem; }
+    .link {
+      display: flex; align-items: center; gap: .9rem; padding: 1rem 1.1rem; border-radius: 18px;
+      text-decoration: none; color: var(--off); background: rgba(246,241,234,.06);
+      border: 1px solid rgba(206,178,146,.28); transition: transform .2s ease, background .2s ease;
+    }
+    .link:hover, .link:focus-visible { background: rgba(246,241,234,.12); transform: translateY(-2px); }
+    .link:focus-visible { outline: 2px solid var(--creme); outline-offset: 3px; }
+    .link--main { background: var(--creme); color: var(--cafe-deep); border-color: var(--creme); }
+    .link--main:hover, .link--main:focus-visible { background: #dcc4a8; }
+    .ico { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: rgba(206,178,146,.16); }
+    .link--main .ico { background: rgba(43,30,21,.12); }
+    .ico svg { width: 20px; height: 20px; fill: currentColor; }
+    .txt { display: flex; flex-direction: column; line-height: 1.3; }
+    .txt strong { font-weight: 500; font-size: 1rem; }
+    .txt small { font-size: .78rem; opacity: .75; margin-top: .15rem; }
+    .arrow { margin-left: auto; opacity: .6; font-size: 1.1rem; }
+
+    footer { margin-top: 2rem; text-align: center; font-size: .72rem; letter-spacing: .08em; color: rgba(246,241,234,.45); }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .intro, .links li { animation: up .7s cubic-bezier(.22,.8,.24,1) both; }
+      .links li:nth-child(1) { animation-delay: .12s; }
+      .links li:nth-child(2) { animation-delay: .2s; }
+      .links li:nth-child(3) { animation-delay: .28s; }
+      @keyframes up { from { opacity: 0; transform: translateY(14px); } }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="cover">
+      <img src="assets/capa.webp" alt="Cleo Duarte, nail designer, segurando produtos para unhas em gel" width="900" height="979" fetchpriority="high" />
+    </div>
+
+    <header class="intro">
+      <img class="mono" src="assets/monograma-light.png" alt="" width="52" height="52" />
+      <h1>Cleo Duarte</h1>
+      <p class="role">Nail Designer</p>
+      <p class="lead">Unhas em gel com técnica, carinho e <em>acabamento impecável.</em></p>
+    </header>
+
+    <ul class="links">
+      <li>
+        <a class="link link--main" href="https://wa.me/5541997030662?text=Ol%C3%A1%2C%20Cleo!%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg></span>
+          <span class="txt"><strong>Agendar pelo WhatsApp</strong><small>(41) 99703-0662</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Ubatuba%2C%20S%C3%A3o%20Francisco%20do%20Sul%20-%20SC" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></span>
+          <span class="txt"><strong>Localização</strong><small>Bairro Ubatuba · São Francisco do Sul</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="https://cleosite.vercel.app/" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-3a15.7 15.7 0 0 0-1.3-3.6A8 8 0 0 1 18.9 8ZM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4ZM4.3 14a8 8 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2h3c.3 1.3.8 2.5 1.3 3.6A8 8 0 0 1 5.1 16Zm3-8h-3a8 8 0 0 1 4.3-3.6C8.9 5.5 8.4 6.7 8.1 8ZM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.3 5.6c.5-1.1 1-2.3 1.3-3.6h3a8 8 0 0 1-4.3 3.6Zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8 8 0 0 1 0 4h-3.4Z"/></svg></span>
+          <span class="txt"><strong>Conheça meu trabalho</strong><small>Serviços, valores e depoimentos</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </li>
+    </ul>
+
+    <footer>São Francisco do Sul – SC</footer>
+  </main>
+</body>
+</html>
